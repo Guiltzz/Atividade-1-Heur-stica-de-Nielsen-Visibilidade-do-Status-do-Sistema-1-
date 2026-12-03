@@ -1,106 +1,106 @@
+
 # Atividade Prática — Avaliação de UX/UI
 
 ## 1ª Heurística de Nielsen: Visibilidade do Status do Sistema
 
-**Objetivo:** Navegar por um e-commerce fictício, simulando uma experiência completa de compra. Durante a navegação, vocês deverão identificar problemas relacionados à visibilidade do status do sistema.
+### Objetivo
+Analisar a experiência do usuário durante a utilização de um e-commerce fictício, identificando falhas na comunicação do sistema e sugerindo melhorias para tornar a navegação mais clara e intuitiva.
 
 ---
 
 ## 1. Cadastro e Login
 
 - [x] Criar uma nova conta.
-- [x] Tentar cadastrar uma conta com dados inválidos.
-- [x] Fazer login com os dados corretos.
-- [x] Tentar fazer login com senha incorreta.
-- [x] Sair da conta e entrar novamente.
+- [x] Testar o cadastro com informações inválidas.
+- [x] Realizar login com os dados corretos.
+- [x] Tentar acessar a conta com senha incorreta.
+- [x] Encerrar a sessão e realizar login novamente.
 
 ## 2. Navegação e Pesquisa
 
-- [x] Pesquisar um produto pelo nome.
-- [x] Pesquisar um produto que não existe.
-- [x] Aplicar filtros no catálogo.
-- [x] Alterar a ordenação dos produtos.
-- [x] Navegar entre diferentes produtos.
+- [x] Buscar produtos pelo nome.
+- [x] Pesquisar produtos que não estão disponíveis.
+- [x] Utilizar os filtros de pesquisa.
+- [x] Modificar a ordem de exibição dos produtos.
+- [x] Acessar diferentes páginas de produtos.
 
 ## 3. Produtos e Favoritos
 
-- [x] Abrir os detalhes de um produto.
-- [x] Adicionar um produto aos favoritos.
-- [x] Remover um produto dos favoritos.
-- [x] Adicionar diferentes produtos ao carrinho.
-- [x] Adicionar o mesmo produto mais de uma vez.
+- [x] Consultar as informações de um produto.
+- [x] Adicionar produtos à lista de favoritos.
+- [x] Retirar produtos dos favoritos.
+- [x] Adicionar produtos diferentes ao carrinho.
+- [x] Adicionar várias unidades do mesmo produto.
 
 ## 4. Carrinho de Compras
 
-- [x] Abrir o carrinho.
-- [x] Aumentar a quantidade de um produto.
-- [x] Diminuir a quantidade de um produto.
-- [x] Remover um produto do carrinho.
-- [x] Conferir o valor total da compra.
+- [x] Visualizar os produtos adicionados.
+- [x] Aumentar a quantidade de produtos.
+- [x] Diminuir a quantidade de produtos.
+- [x] Excluir produtos do carrinho.
+- [x] Conferir o preço final da compra.
 
 ## 5. Finalização da Compra
 
-- [x] Iniciar o processo de checkout.
-- [x] Preencher os dados de entrega.
-- [x] Tentar continuar com campos incompletos.
-- [x] Selecionar uma forma de pagamento.
-- [x] Finalizar a compra simulada.
-- [x] Verificar se existe confirmação do pedido.
+- [x] Acessar a página de pagamento.
+- [x] Informar os dados de entrega.
+- [x] Testar o preenchimento incompleto dos campos.
+- [x] Escolher uma opção de pagamento.
+- [x] Realizar uma compra de teste.
+- [x] Conferir a mensagem de confirmação do pedido.
 
 ## 6. Conta e Pedidos
 
-- [x] Consultar os dados da conta.
-- [x] Procurar o histórico de pedidos.
-- [x] Verificar as informações de uma compra.
-- [x] Tentar identificar o status do pedido.
+- [x] Visualizar as informações pessoais.
+- [x] Consultar os pedidos realizados.
+- [x] Verificar os detalhes de uma compra.
+- [x] Consultar o andamento do pedido.
 
 ---
 
-## 7. O que observar durante os testes?
+## 7. Pontos Observados Durante os Testes
 
-Durante cada ação, respondam às seguintes perguntas:
+Durante a utilização do sistema, foram analisados os seguintes aspectos:
 
-1. O sistema informou que recebeu minha ação?
-2. Consigo identificar o que está acontecendo?
-3. Sei se a operação foi concluída, está em andamento ou apresentou algum erro?
-4. O sistema fornece informações suficientes para que eu saiba o que fazer em seguida?
+1. O sistema apresenta algum retorno após uma ação?
+2. As informações exibidas são claras e fáceis de entender?
+3. É possível saber quando uma operação foi concluída ou apresentou algum erro?
+4. O usuário recebe orientações sobre o próximo passo?
+5. As alterações realizadas aparecem imediatamente na interface?
 
 ---
 
-## 8. Entrega da Atividade
+## 8. Registro dos Problemas Identificados
 
-Cada aluno ou grupo deverá identificar **pelo menos 8 problemas de usabilidade** relacionados à primeira heurística de Nielsen.
-
-Para cada problema encontrado, registre:
-
-| Item | Descrição |
-|---|---|
-| **Tela ou funcionalidade** | Onde o problema aconteceu? |
-| **Ação realizada** | O que vocês estavam tentando fazer? |
-| **Problema identificado** | Qual informação o sistema deixou de apresentar? |
-| **Solução proposta** | Como a interface poderia ser melhorada? |
-
-### Modelo de Registro dos Problemas
+Abaixo estão os principais problemas observados durante a simulação de compra, juntamente com possíveis melhorias.
 
 | Nº | Tela/Funcionalidade | Ação realizada | Problema identificado | Solução proposta |
 |---|---|---|---|---|
-| 1 |Carrinho |	Cliquei em adicionar um produto ao carrinho. | Nao apareceu nenhuma mensagem confirmando que o produto foi adicionado. | Mostrar uma mensagem de confirmacao e atualizar o contador do carrinho. |
-| 2 | Favoritos |Cliquei no coracao de um produto. |Nao houve nenhuma mudanca visual indicando que o produto foi favoritado. |Alterar a cor do coracao quando o produto for favoritado. |
-| 3 |Cadastro |Preenchi os dados e criei uma conta. |Nao apareceu nenhuma confirmacao de que a conta foi criada. |Mostrar uma mensagem de cadastro realizado com sucesso. |
-| 4 |Login |Tentei entrar com uma senha incorreta. |O sistema nao informou que a senha estava incorreta. |Mostrar uma mensagem de erro informando que os dados estao incorretos. |
-| 5 |Login |Entrei com os dados corretos. |A janela fechou sem informar que o login foi realizado com sucesso. |Mostrar uma mensagem de boas vindas. |
-| 6 |Carrinho |Aumentei ou diminui a quantidade de um produto. |A quantidade e o valor total nao foram atualizados imediatamente. |Atualizar os valores automaticamente apos cada alteracao. |
-| 7 |Checkout |Preenchi o endereco de entrega e cliquei em continuar. |O sistema avancou sem confirmar que os dados foram registrados. |Mostrar uma confirmacao dos dados de entrega. |
-| 8 |Finalizacao da compra |Cliquei em confirmar pedido. |A compra foi registrada, mas nao apareceu nenhuma confirmacao de conclusao. |Mostrar uma tela informando que o pedido foi realizado com sucesso. |
+| 1 | Carrinho | Adicionei um produto ao carrinho. | Não apareceu uma notificação indicando que o produto foi adicionado. | Exibir uma mensagem de confirmação e atualizar o ícone do carrinho. |
+| 2 | Favoritos | Selecionei o coração de um produto. | Não houve uma alteração visual clara indicando que o produto foi salvo. | Alterar a aparência do ícone após adicionar aos favoritos. |
+| 3 | Cadastro | Finalizei o preenchimento dos dados para criar uma conta. | Não foi apresentada uma mensagem informando que o cadastro foi concluído. | Exibir uma notificação de cadastro realizado com sucesso. |
+| 4 | Login | Tentei acessar a conta utilizando uma senha incorreta. | Não foi apresentada uma informação clara sobre o erro ocorrido. | Exibir um aviso informando que a senha ou os dados estão incorretos. |
+| 5 | Login | Acessei a conta utilizando os dados corretos. | Não houve uma indicação visual de que o acesso foi realizado. | Mostrar uma mensagem de boas-vindas após a autenticação. |
+| 6 | Carrinho | Modifiquei a quantidade de um produto. | O sistema não apresentou imediatamente a atualização dos valores. | Atualizar automaticamente a quantidade e o preço total da compra. |
+| 7 | Checkout | Informei o endereço de entrega e avancei para a próxima etapa. | Não houve uma confirmação visual de que o endereço foi salvo. | Apresentar um resumo dos dados informados antes de continuar. |
+| 8 | Finalização da compra | Confirmei o pedido. | Não apareceu uma mensagem indicando que a compra foi finalizada. | Exibir uma tela de confirmação com o número e os detalhes do pedido. |
 
 ---
 
-## 9. Orientações Importantes
+## 9. Conclusão
 
-**Atenção:** Não basta escrever que determinada funcionalidade não funcionou. É necessário explicar qual informação está faltando e como o sistema deveria comunicar seu estado ao usuário.
+A realização desta atividade permitiu compreender a importância da primeira heurística de Nielsen, que trata da visibilidade do status do sistema.
 
-### Desafio Final
+Durante a análise, foram identificadas situações em que a falta de mensagens, notificações e alterações visuais pode deixar o usuário confuso sobre o resultado de suas ações.
 
-O site possui problemas intencionais de usabilidade. Vocês deverão descobri-los sem receber dicas sobre onde estão.
+As melhorias propostas buscam tornar o sistema mais comunicativo, permitindo que o usuário saiba quando uma operação foi iniciada, concluída ou apresentou algum problema.
 
-O objetivo não é apenas identificar falhas, mas também **propor soluções que tornem a experiência do usuário mais clara, intuitiva e confiável.**
+Dessa maneira, a aplicação se torna mais intuitiva, organizada e confiável.
+
+---
+
+**Heurística analisada:** 1 — Visibilidade do Status do Sistema.
+
+**Referência:** Jakob Nielsen — 10 Heurísticas de Usabilidade.
+
+**Atividade:** Avaliação prática de UX/UI.
