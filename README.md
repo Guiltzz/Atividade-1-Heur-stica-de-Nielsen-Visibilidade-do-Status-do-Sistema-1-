@@ -87,20 +87,13 @@ Abaixo estão os principais problemas observados durante a simulação de compra
 
 ---
 
-## 9. Conclusão
+## 9. Orientações Importantes
 
-A realização desta atividade permitiu compreender a importância da primeira heurística de Nielsen, que trata da visibilidade do status do sistema.
+**Atenção:** Não basta escrever que determinada funcionalidade não funcionou. É necessário explicar qual informação está faltando e como o sistema deveria comunicar seu estado ao usuário.
 
-Durante a análise, foram identificadas situações em que a falta de mensagens, notificações e alterações visuais pode deixar o usuário confuso sobre o resultado de suas ações.
+### Desafio Final
 
-As melhorias propostas buscam tornar o sistema mais comunicativo, permitindo que o usuário saiba quando uma operação foi iniciada, concluída ou apresentou algum problema.
+O site possui problemas intencionais de usabilidade. Vocês deverão descobri-los sem receber dicas sobre onde estão.
 
-Dessa maneira, a aplicação se torna mais intuitiva, organizada e confiável.
+O objetivo não é apenas identificar falhas, mas também **propor soluções que tornem a experiência do usuário mais clara, intuitiva e confiável.**
 
----
-
-**Heurística analisada:** 1 — Visibilidade do Status do Sistema.
-
-**Referência:** Jakob Nielsen — 10 Heurísticas de Usabilidade.
-
-**Atividade:** Avaliação prática de UX/UI.
