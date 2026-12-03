@@ -1,0 +1,1 @@
+# Atividade-1-Heur-stica-de-Nielsen-Visibilidade-do-Status-do-Sistema-1-
